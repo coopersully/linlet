@@ -1,0 +1,27 @@
+# Rust and bridge build output
+/target/
+node_modules/
+__pycache__/
+.ruff_cache/
+*.pyc
+
+# Local environment and Linear authorization state
+.env
+.env.*
+!.env.example
+.linear-multi-mcp/
+.mcp-auth/
+.registries/
+*_tokens.json
+*_client_info.json
+*_code_verifier.txt
+*.pem
+*.key
+
+# Local tools, logs, and editor state
+/work/
+/outputs/
+*.log
+.DS_Store
+.idea/
+.vscode/
